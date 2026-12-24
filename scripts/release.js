@@ -135,6 +135,9 @@ function releaseEntry({ manifest, packages, repo, tag, notes, notesEn, now = new
   }
   const release = { version: manifest.version, publishedAt: now.toISOString().replace(/\.\d{3}Z$/, 'Z') };
   if (manifest.requires) release.requires = manifest.requires;
+  if (Array.isArray(manifest.dependencies) && manifest.dependencies.length) {
+    release.dependencies = manifest.dependencies;
+  }
   release.assets = assets;
   if (notes) release.notes = notes;
   if (notesEn) release.notesEn = notesEn;

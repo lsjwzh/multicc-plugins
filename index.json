@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T06:06:08Z",
+  "updatedAt": "2026-12-24T15:58:10Z",
   "plugins": [
     {
       "id": "chrome-proxy-launcher",
@@ -261,8 +261,41 @@
       "category": "browser",
       "summary": "本地原生运行 Web2API、插件转发请求、联检 keeper 登录态，可选绑定隔离出口。",
       "summaryEn": "Runs Web2API natively, forwards requests through the plugin, checks keeper login state, optional isolated-egress binding.",
-      "latest": "0.3.0",
+      "latest": "0.3.1",
       "releases": [
+        {
+          "version": "0.3.1",
+          "publishedAt": "2026-12-24T06:47:42Z",
+          "requires": {
+            "multicc": ">=2.27.23",
+            "pluginApi": 2,
+            "platforms": [
+              {
+                "os": "darwin",
+                "arch": [
+                  "arm64"
+                ],
+                "minOS": "12.0"
+              }
+            ]
+          },
+          "dependencies": [
+            {
+              "id": "gemini-session-keeper",
+              "version": ">=0.1.0",
+              "required": true
+            }
+          ],
+          "assets": {
+            "darwin-arm64": {
+              "url": "https://github.com/lsjwzh/multicc-plugins/releases/download/gemini-web2api-v0.3.1/gemini-web2api-0.3.1-darwin-arm64.zip",
+              "sha256": "4ea45f6f105c793239e4cf89fa1c8f0cdaf4be36a10722bf79a1705dd9faa319",
+              "size": 9363876
+            }
+          },
+          "notes": "本机原生运行 Gemini Web2API，支持插件转发、keeper 联检和 Provider 借道分享；安装时自动安装 gemini-session-keeper。",
+          "notesEn": "Run Gemini Web2API natively with plugin forwarding and keeper checks; installing it automatically installs gemini-session-keeper."
+        },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-24T06:05:49Z",
