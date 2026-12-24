@@ -1,5 +1,5 @@
 {
   "schema": 1,
   "keyId": "catalog-2026-10",
-  "signature": "56ErYofuZ77cHZ/qLMW+/uFVaJpVqJqXVtQmxRMttvXUnbFr3onzhbZqwthw+En2cgrwvAmEWJB5xATjrVhSCg=="
+  "signature": "aXS+WUyKoD5ZHZuzj3Foau02vu+nMGeS/jD0grzESsCcmApPz+JBG5pdmeWQnbPQjJD57iaLItqNG4uw3c5nCA=="
 }
